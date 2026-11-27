@@ -9,6 +9,7 @@ The project begins with fungal mycelium and its ecological relationships, while 
 - [Research Roadmap](RESEARCH-ROADMAP.md): staged priorities and standards for reproducible work.
 - [Starter Literature Review](LITERATURE-REVIEW.md): peer-reviewed starting points, evidence gaps, and open questions.
 - [Contributing](CONTRIBUTING.md): how to participate.
+- [Comprehensive Knowledge Base & Action Plan](COMPREHENSIVE-KNOWLEDGE-AND-ACTION-PLAN.md): broad research domains, evidence standards, ethics, governance, pilot design, roles, and a 90-day action plan.
 
 ## Core commitments
 - Scientific integrity: separate evidence, interpretation, hypothesis, and philosophical reflection.
