@@ -7,6 +7,7 @@ The project begins with fungal mycelium and its ecological relationships, while 
 ## Start here
 - [Founding Vision](FOUNDING-VISION.md): purpose, principles, research scope, and long-term direction.
 - [Research Roadmap](RESEARCH-ROADMAP.md): staged priorities and standards for reproducible work.
+- [Starter Literature Review](LITERATURE-REVIEW.md): peer-reviewed starting points, evidence gaps, and open questions.
 - [Contributing](CONTRIBUTING.md): how to participate.
 
 ## Core commitments
