@@ -11,6 +11,8 @@ The project begins with fungal mycelium and its ecological relationships, while 
 - [Contributing](CONTRIBUTING.md): how to participate.
 - [Comprehensive Knowledge Base & Action Plan](COMPREHENSIVE-KNOWLEDGE-AND-ACTION-PLAN.md): broad research domains, evidence standards, ethics, governance, pilot design, roles, and a 90-day action plan.
 
+- [University Outreach Directory](UNIVERSITY-OUTREACH-DIRECTORY.md): relevant research groups, public contacts, an email template, and an outreach protocol.
+
 ## Core commitments
 - Scientific integrity: separate evidence, interpretation, hypothesis, and philosophical reflection.
 - Respect for all life: seek approaches that protect human communities and the wider living world.
